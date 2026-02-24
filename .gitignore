@@ -10,8 +10,9 @@ data/archive/HAM10000_images_part_1/**
 data/archive/HAM10000_images_part_2/**
 data/archive/ISIC_Dataset/**
 
-# Keep CSV metadata files
-!data/archive/*.csv
+# Keep small CSVs; exclude large pixel-encoded datasets
+data/archive/hmnist_28_28_L.csv
+data/archive/hmnist_28_28_RGB.csv
 
 # ─── Model checkpoints ────────────────────────────────────────────────────────
 *.pth
@@ -52,4 +53,5 @@ Thumbs.db
 # ─── Outputs (keep plots/metrics/reports, exclude heavy checkpoints) ──────────
 ham10000/outputs/checkpoints/
 ham10000/outputs/runs/
+ham10000/outputs/comparison/
 Segmentation/outputs/checkpoints/
