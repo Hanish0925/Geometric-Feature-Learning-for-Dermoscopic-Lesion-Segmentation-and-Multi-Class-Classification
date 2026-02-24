@@ -1,0 +1,55 @@
+# ─── Dataset & large binary files ────────────────────────────────────────────
+data/archive/HAM10000_images_part_1/
+data/archive/HAM10000_images_part_2/
+data/archive/ISIC_Dataset/ISIC2018_Task1-2_Training_Input/
+data/archive/ISIC_Dataset/ISIC2018_Task1-2_Validation_Input/
+data/archive/ISIC_Dataset/ISIC2018_Task1-2_Test_Input/
+data/archive/ISIC_Dataset/ISIC2018_Task1_Training_GroundTruth/
+# Raw dermoscopy images only (very large)
+data/archive/HAM10000_images_part_1/**
+data/archive/HAM10000_images_part_2/**
+data/archive/ISIC_Dataset/**
+
+# Keep CSV metadata files
+!data/archive/*.csv
+
+# ─── Model checkpoints ────────────────────────────────────────────────────────
+*.pth
+*.pt
+*.ckpt
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Virtual environments ─────────────────────────────────────────────────────
+venv/
+env/
+.env
+.venv/
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ─── Outputs (keep plots/metrics/reports, exclude heavy checkpoints) ──────────
+ham10000/outputs/checkpoints/
+ham10000/outputs/runs/
+Segmentation/outputs/checkpoints/

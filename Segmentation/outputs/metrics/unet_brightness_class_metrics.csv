@@ -1,0 +1,3 @@
+class,n,dice,iou,precision,recall,specificity
+unknown,390,0.81,0.7134,0.8737,0.8194,0.9639
+OVERALL,390,0.81,0.7134,0.8737,0.8194,0.9639

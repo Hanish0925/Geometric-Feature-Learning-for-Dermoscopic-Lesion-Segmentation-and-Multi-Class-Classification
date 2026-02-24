@@ -1,0 +1,2 @@
+class,n_samples,mean_dice,mean_iou,pct_over_seg,pct_boundary_leak,pct_missed
+unknown,390,0.8756,0.7975,2.3,4.1,11.0
